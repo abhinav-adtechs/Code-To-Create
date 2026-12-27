@@ -113,7 +113,7 @@ flowchart TB
     HOME --> PS["problem-statements/problemStatements.html"]
     HOME --> ABT["about-us/aboutUs.html"]
     HOME --> CON["contact-us/"]
-    HOME -->|"Register buttons"| RT["reg-temp/reg-temp.html<br/>sign-in placeholder"]
+    HOME -->|"Register links"| REG
     CON --> CPHP["contact-us/index.php<br/>contact form + handler"]
     P(["Participant"]) --> REG["registration-page/index.php<br/>registration form + handler"]
     CPHP -->|"INSERT INTO contact"| DB[("MySQL · hack<br/>contact · registrations")]
@@ -142,7 +142,7 @@ python3 -m http.server 8000
 Open <http://localhost:8000/>.
 
 > [!TIP]
-> The home page nav links point at folders (`schedule/`, `about-us/`, …), which a plain static server shows as directory listings. Open the pages directly instead:
+> The landing page links directly to the schedule, rules, problem statements and team pages. You can also open these static pages by URL.
 >
 > - `/schedule/schedule.html`
 > - `/rules-regulation/rulesAndregulations.html`
@@ -197,7 +197,7 @@ Code-To-Create/
 │   ├── hack.sql                    # earlier schema (registrations only)
 │   ├── assets/                     # Material Admin / BoostBox template CSS + JS (~9 MB)
 │   └── materialadmin/forms/        # template demo pages
-├── homepage/index.html             # meta-refresh to the pre-2.2 homePage.html
+├── homepage/index.html             # meta-refresh and fallback link to the current landing page
 ├── db.sql                          # MySQL schema for the `hack` database
 ├── new-assets/                     # logos, theme icons, quote portraits, team photos, sponsor logos
 └── wp-content/                     # mirrored WordPress theme bundle: minified CSS/JS, images (~8 MB)
